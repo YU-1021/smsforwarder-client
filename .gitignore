@@ -1,0 +1,24 @@
+# 编译产物
+SmsForwarderClient.exe
+*.exe
+
+# 前端构建产物
+frontend/node_modules/
+frontend/dist/
+backend/dist/
+
+# Go 依赖缓存
+backend/vendor/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
